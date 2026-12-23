@@ -72,7 +72,7 @@ export const LEGAL_LAST_UPDATED = "November 9, 2026";
 
 const PRIVACY_EMAIL = "privacy@zbestmedia.com";
 const LEGAL_EMAIL = "legalnotice@zbestmedia.com";
-const MAILING_ADDRESS = "[BUSINESS MAILING ADDRESS]";
+const MAILING_ADDRESS = "3726 1/2 West Slauson Avenue, Los Angeles, CA 90043"; // Founder-confirmed 2026-12-23.
 const ACCESSIBILITY_EMAIL = "privacy@zbestmedia.com";
 const BILLING_EMAIL = "billing@zbestmedia.com";
 
